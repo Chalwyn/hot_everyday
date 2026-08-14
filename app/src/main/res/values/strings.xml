@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">今日热点</string>
+    <string name="brand_mark">热点</string>
+    <string name="brand_name">今日热点</string>
+    <string name="live_hot">实时热榜</string>
+    <string name="now_trending">NOW TRENDING</string>
+    <string name="top_story">TOP STORY</string>
+    <string name="complete_list">完整榜单</string>
+    <string name="rank">排名</string>
+    <string name="hotness">热度</string>
+    <string name="refresh">刷新</string>
+    <string name="refreshing">刷新中</string>
+    <string name="syncing">正在同步</string>
+    <string name="synced">数据已同步</string>
+    <string name="cached_available">缓存可用</string>
+    <string name="first_load_hint">首次加载可能需要几秒</string>
+    <string name="loading_hot">热点连接中…</string>
+    <string name="loading_hint">正在整理今天的热门内容</string>
+    <string name="error_title">热点暂时走丢了</string>
+    <string name="retry">再试一次</string>
+    <string name="open_story">打开热点：%1$s</string>
+    <string name="no_browser">没有找到可打开链接的应用</string>
+    <string name="update_time">更新于 %1$s</string>
+    <string name="heat_rising">热度上升中</string>
+    <string name="heat_ten_thousand">%1$.1f万热度</string>
+    <string name="heat_value">%1$s 热度</string>
+    <string name="external_arrow">↗</string>
+</resources>

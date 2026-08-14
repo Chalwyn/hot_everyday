@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">18dp</dimen>
+    <dimen name="topbar_height">64dp</dimen>
+    <dimen name="platform_bar_height">62dp</dimen>
+    <dimen name="story_gap">7dp</dimen>
+</resources>
